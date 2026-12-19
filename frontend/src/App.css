@@ -1,0 +1,556 @@
+
+/* ===============================
+   OPPORTUNITYHUB - MAIN DESIGN
+================================ */
+
+/* GLOBAL DASHBOARD LAYOUT */
+
+.dashboard-container {
+    min-height: 100vh;
+    background: #f7f9ff;
+}
+
+.dashboard-header {
+    min-height: 75px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #ffffff;
+    border-bottom: 1px solid #e8edf7;
+    box-shadow: 0 3px 15px rgba(30, 50, 100, 0.04);
+}
+
+.dashboard-header h2 {
+    color: var(--navy);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.dashboard-header button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.dashboard-header button:hover {
+    background: var(--primary-dark);
+}
+
+.dashboard-content {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 40px 30px;
+}
+
+/* HEADER ACTIONS */
+
+.student-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.student-header-actions span {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* WELCOME SECTION */
+
+.student-welcome {
+    padding: 35px;
+    border-radius: 18px;
+    margin-bottom: 28px;
+    background: linear-gradient(120deg, #f0edff, #e9efff);
+}
+
+.student-eyebrow {
+    color: var(--primary) !important;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px !important;
+}
+
+.student-welcome h1 {
+    margin-bottom: 10px;
+}
+
+.student-welcome p:last-child {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* DASHBOARD STATISTICS */
+
+.student-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.student-stat-card {
+    padding: 25px;
+    border-radius: 14px;
+    background: white;
+    border: 1px solid #e8e8f3;
+    box-shadow: 0 5px 20px rgba(20, 30, 70, 0.04);
+}
+
+.student-stat-card span {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.student-stat-card h2 {
+    color: var(--primary);
+    font-size: 30px;
+    margin-top: 12px;
+}
+
+/* DASHBOARD TABS */
+
+.student-tabs {
+    display: flex;
+    gap: 12px;
+    border-bottom: 1px solid #e5e5ef;
+    margin-bottom: 30px;
+    overflow-x: auto;
+}
+
+.student-tabs button {
+    flex-shrink: 0;
+    padding: 14px 20px;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-weight: 700;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.student-tabs button:hover,
+.student-tabs button.active {
+    color: var(--primary);
+}
+
+.student-tabs button.active {
+    border-bottom-color: var(--primary);
+}
+
+/* OPPORTUNITY SECTION */
+
+.student-section {
+    margin-bottom: 40px;
+}
+
+.student-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.student-section-heading h2 {
+    color: var(--navy);
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.student-section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.student-section-heading input {
+    width: 330px;
+    max-width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dedfee;
+    border-radius: 9px;
+    outline: none;
+}
+
+.student-section-heading input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(86, 54, 217, 0.08);
+}
+
+/* OPPORTUNITY CARDS */
+
+.opportunity-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.opportunity-card {
+    min-width: 0;
+    padding: 25px;
+    background: white;
+    border: 1px solid #e8e8f3;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(20, 30, 70, 0.04);
+    transition: 0.25s;
+}
+
+.opportunity-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(20, 30, 70, 0.09);
+}
+
+.opportunity-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.opportunity-type {
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #eeeaff;
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.opportunity-deadline {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.opportunity-card h3 {
+    color: var(--navy);
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.opportunity-company {
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.opportunity-description {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.opportunity-details {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    color: #59657d;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.opportunity-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.opportunity-skills span {
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: #f3f4fa;
+    color: #4c5872;
+    font-size: 11px;
+}
+
+/* APPLY BUTTONS */
+
+.apply-button,
+.application-form-actions button {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    background: var(--primary);
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.apply-button:hover,
+.application-form-actions button:hover {
+    background: var(--primary-dark);
+}
+
+.apply-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.applied-button {
+    padding: 12px 20px;
+    border: 1px solid #b8e2c5;
+    border-radius: 8px;
+    background: #eaf8ee;
+    color: #278348;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: not-allowed;
+}
+
+/* APPLICATION FORM */
+
+.application-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 22px;
+    padding-top: 20px;
+    border-top: 1px solid #e8e8f3;
+}
+
+.application-form h4 {
+    color: var(--navy);
+    margin-bottom: 5px;
+}
+
+.application-form label {
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.application-form input,
+.application-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dedfee;
+    border-radius: 8px;
+    outline: none;
+    font-size: 13px;
+    font-family: inherit;
+}
+
+.application-form input:focus,
+.application-form textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(86, 54, 217, 0.08);
+}
+
+.application-form textarea {
+    resize: vertical;
+}
+
+.application-form-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.application-form-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.application-form-actions .cancel-apply {
+    background: #eceef5;
+    color: #4b5871;
+}
+
+.application-form-actions .cancel-apply:hover {
+    background: #dfe2ed;
+}
+
+/* SUCCESS AND ERROR MESSAGES */
+
+.student-message {
+    padding: 14px 18px;
+    border-radius: 9px;
+    margin-bottom: 22px;
+    font-size: 13px;
+}
+
+.student-error {
+    background: #fff0f0;
+    color: #bd2525;
+}
+
+.student-success {
+    background: #eaf8ee;
+    color: #278348;
+}
+
+/* EMPTY STATE */
+
+.student-empty {
+    padding: 45px 25px;
+    text-align: center;
+    background: white;
+    border: 1px solid #e8e8f3;
+    border-radius: 14px;
+    color: var(--muted);
+}
+
+.student-empty h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.student-empty p {
+    margin-bottom: 20px;
+}
+
+.student-empty .apply-button {
+    margin-top: 20px;
+}
+
+/* APPLICATIONS LIST */
+
+.applications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.application-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 23px;
+    border: 1px solid #e8e8f3;
+    border-radius: 13px;
+    background: white;
+}
+
+.application-card h3 {
+    color: var(--navy);
+    margin-bottom: 7px;
+    font-size: 17px;
+}
+
+.application-card p {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.application-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.application-status {
+    flex-shrink: 0;
+    padding: 8px 13px;
+    border-radius: 20px;
+    background: #f0f1f5;
+    color: #59657d;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.status-shortlisted,
+.status-selected {
+    background: #e5f7eb;
+    color: #278348;
+}
+
+.status-rejected {
+    background: #fff0f0;
+    color: #bd2525;
+}
+
+.status-under-review {
+    background: #fff5df;
+    color: #a66b00;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .opportunity-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .student-section-heading input {
+        width: 100%;
+    }
+}
+
+@media (max-width: 650px) {
+    .dashboard-header {
+        padding: 15px 18px;
+    }
+
+    .dashboard-header h2 {
+        font-size: 19px;
+    }
+
+    .dashboard-content {
+        padding: 30px 18px;
+    }
+
+    .student-header-actions {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .student-header-actions span {
+        font-size: 11px;
+    }
+
+    .student-welcome {
+        padding: 25px 20px;
+    }
+
+    .student-stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .student-tabs button {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+
+    .application-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .opportunity-card {
+        padding: 20px;
+    }
+
+    .opportunity-card-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
